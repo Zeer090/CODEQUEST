@@ -1,0 +1,992 @@
+{
+ "columns": 16,
+ "image": "logic_forest_tileset.png",
+ "imageheight": 480,
+ "imagewidth": 512,
+ "margin": 0,
+ "spacing": 0,
+ "name": "logic_forest_tileset",
+ "tilecount": 240,
+ "tilewidth": 32,
+ "tileheight": 32,
+ "type": "tileset",
+ "version": "1.10",
+ "tiledversion": "1.10.2",
+ "tiles": [
+  {
+   "id": 0,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "grass_a"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "grass_b"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "grass_c"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "forest_floor"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "dirt"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "cobble"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "sand"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "water"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "deep_water"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "crystal_ground"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "ruin_floor"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "arena_floor"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "camp_ground"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "path_crystal"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "path_arena"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "bridge_top"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "bridge_mid"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "bridge_bot"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_green_top"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_green_base"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_dark_top"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_dark_base"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_pine_top"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_pine_base"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_crystal_top"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_crystal_base"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_dead_top"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tree_dead_base"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "bush"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "bush_flower"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "flower_red"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "flower_yellow"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "flower_blue"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "flower_white"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "grass_tuft"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "mushroom_red"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "mushroom_blue"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "rock_small"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "rock_big"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "stump"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "log"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "crystal_blue"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "crystal_purple"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "crystal_pink"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "crystal_big"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "lantern"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "sign"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "chest_closed"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "chest_open"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "ruin_pillar"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "ruin_pillar_broken"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "ruin_wall"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "ruin_wall_moss"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "ruin_wall_dark"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "ruin_altar"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "pillar_small"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "rune_cyan"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "rune_red"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tent_tl"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tent_tr"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tent_bl"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "tent_br"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "campfire"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "barrel"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "crate"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "gate_pillar"
+    },
+    {
+     "name": "solid",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "beam_v_top"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "beam_v_mid"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "beam_v_bot"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "beam_h_left"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "beam_h_mid"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "beam_h_right"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "portal"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "quest_scroll"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "quest_book"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "quest_shard"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "npc_ranger"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "npc_nova"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "npc_lyra"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "properties": [
+    {
+     "name": "nama",
+     "type": "string",
+     "value": "npc_eron"
+    }
+   ]
+  }
+ ]
+}

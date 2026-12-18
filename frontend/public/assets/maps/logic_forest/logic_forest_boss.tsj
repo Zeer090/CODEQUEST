@@ -1,0 +1,15 @@
+{
+ "columns": 1,
+ "image": "logic_forest_boss.png",
+ "imageheight": 64,
+ "imagewidth": 64,
+ "margin": 0,
+ "spacing": 0,
+ "name": "logic_forest_boss",
+ "tilecount": 1,
+ "tilewidth": 64,
+ "tileheight": 64,
+ "type": "tileset",
+ "version": "1.10",
+ "tiledversion": "1.10.2"
+}

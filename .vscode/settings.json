@@ -1,0 +1,7 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "files.associations": {
+    "**/public/assets/maps/**/*.tsx": "xml",
+    "**/backup_logic_forest_asli/**/*.tsx": "xml"
+  }
+}

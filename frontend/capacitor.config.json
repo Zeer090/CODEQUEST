@@ -1,0 +1,8 @@
+{
+  "appId": "com.codequest.rpg",
+  "appName": "CODEQUEST",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "codequest-sandbox",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "runner.js",
+  "scripts": {
+    "start": "node runner.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

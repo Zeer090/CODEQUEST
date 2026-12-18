@@ -1,0 +1,33 @@
+# Environment & Secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+
+# Build & Generated Outputs
+frontend/dist/
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/local.properties
+frontend/android/app/src/main/assets/public/
+frontend/android/capacitor-cordova-android-plugins/
+
+# Laravel Runtime Logs & Caches
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*.php
+
+# Large Release Binaries & Local Backups
+*.apk
+*.aab
+LAPORAN_CODEQUEST.pdf
+backup_*/
+screenshots/
